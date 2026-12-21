@@ -56,6 +56,13 @@ The NRC VAD lexicon is not needed: teacher T0 reads the `nrc_V_mean` / `nrc_A_me
 | `example_10000_rows.csv` | 10,000 rows drawn at random from `x_train_final` (same columns) |
 | `work/models/student_tfidf_v2/` | final student (hashed TF-IDF + Ridge, trained from scratch) |
 | `work/artifacts/` | frozen constants: CCC calibration and final blend, intensity T7, sitting prior, component D, frequent texts, holdout |
+
+## documents
+
+
+- [Scientific paper](scientific_paper.pdf): method and results
+- [White Book](whitebook.pdf): societal findings and use cases
+- [Maths explained](maths_explained.pdf): proofs of the formulas used
 | `work/pseudo_note/C_clean__train.parquet` | train pseudo-label (float32, 869,896 rows, 11 MB), to train the student without the lexicons |
 | `Features_dictionary_EN_FR.xlsx` | provided variable dictionary (choice of the student's variables) |
 | `requirements.txt` | computing libraries, exact versions |
