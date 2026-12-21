@@ -1,0 +1,11 @@
+# Hi!ckathon 7 — computing libraries, exact versions (Python 3.11).
+# No pre-trained-model library: every model is trained from scratch by our code.
+numpy==2.4.6
+pandas==3.1.1
+pyarrow==26.0.1
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0
+# reading of the variable dictionary and of the French norms (retraining only)
+openpyxl==3.1.5
